@@ -84,9 +84,10 @@
     "classification": [
       "source-content-api"
     ],
-    "ok": true,
+    "ok": null,
     "skipped_template": true,
-    "note": "GitHub API hypermedia URL template; not a concrete file."
+    "note": "GitHub API hypermedia URL template; not a concrete file.",
+    "status": "skipped_template"
   },
   {
     "url": "https://github.com/conwnet/wpa-dictionary/blob/115af357a48140153bfdd8903c80a2eec3844276/README.md",

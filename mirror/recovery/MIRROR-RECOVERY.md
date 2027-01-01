@@ -11,7 +11,7 @@
 
 1. 重新下载 2 个 PR 的 `.patch` 与 `.diff`，成功 4/4。
 2. 对已删除或当前 API 不可见的 PR #17、#18 保存 API 错误、HTTP 状态和 Git 引用证据；其提交对象仍在 bundle 中。
-3. 扫描 Issue/PR 正文、评论、Review、时间线及 GitHub 元数据：识别源码文件链接 16 个，具体文件 Git 对象校验成功 16 个，API 模板跳过 1 个。
+3. 扫描 Issue/PR 正文、评论、Review、时间线及 GitHub 元数据：识别源码文件链接 16 个，具体文件 具体文件 Git 对象校验成功 15 个，API 模板跳过 1 个。
 4. 识别并下载真正的 Issue/PR 附件：0 个，成功 0 个。
 5. 归档 Issue/PR 参与者头像：29 个，成功 29 个。
 6. 上游 Release 附件数量为 0；Wiki 仓库不存在；Actions 运行数量为 0。
