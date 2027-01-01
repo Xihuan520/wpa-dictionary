@@ -58,6 +58,16 @@
     "total_commits": 14,
     "manifest": "mirror/pulls/reconstructed/reconstruction-manifest.json",
     "report": "mirror/recovery/deleted-pr-reconstruction-r4.md",
-    "note": "PR #17 and #18 original GitHub patch endpoints remain 404, but their preserved head refs and commit objects allow cumulative binary diffs and per-commit format-patch files to be reconstructed."
+    "note": "PR #17 and #18 original GitHub patch endpoints remain 404, but their preserved head refs and commit objects allow cumulative binary diffs and per-commit format-patch files to be reconstructed.",
+    "release_tag": "mirror-reconstruction-final-r5-20270101-231416",
+    "release_url": "https://github.com/Xihuan520/wpa-dictionary/releases/tag/mirror-reconstruction-final-r5-20270101-231416",
+    "target_sha_after": "b933de87e3ffe9d134f2dfe48138d423374530f4",
+    "bundle_path": "archive/r4/wpa-dictionary-all-refs-mirror-deleted-pr-patches-r4-20270101-231200.bundle",
+    "final_ref_verification": "mirror/recovery/FINAL-REF-VERIFY-mirror-deleted-pr-patches-r4-20270101-231200.json",
+    "missing_remote_refs": [],
+    "ref_mismatches": [],
+    "source_content_tag": "mirror-deleted-pr-patches-r4-20270101-231200",
+    "source_content_release_note": "该标签保留重建补丁的代码提交；最终合并归档使用 R5 Release。",
+    "archive_generated_at": "2027-01-01T15:14:16+00:00"
   }
 }

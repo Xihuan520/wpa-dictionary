@@ -1,0 +1,88 @@
+{
+  "generated_at": "2027-01-01T15:13:37.388669+00:00",
+  "repository": "https://github.com/Xihuan520/wpa-dictionary",
+  "release_tag": "mirror-deleted-pr-patches-r4-20270101-231200",
+  "release_url": "https://github.com/Xihuan520/wpa-dictionary/releases/tag/mirror-deleted-pr-patches-r4-20270101-231200",
+  "expected_commit": "b933de87e3ffe9d134f2dfe48138d423374530f4",
+  "tag_object_sha": "58d258b11ab84530a777b88f981943bc7a586994",
+  "tag_peeled_commit_sha": "b933de87e3ffe9d134f2dfe48138d423374530f4",
+  "local_ref_count": 9,
+  "bundle_ref_count": 9,
+  "remote_ref_count": 9,
+  "expected_ref_count": 6,
+  "missing_remote_refs": [],
+  "ref_mismatches": [],
+  "bundle": {
+    "path": "archive/r4/wpa-dictionary-all-refs-mirror-deleted-pr-patches-r4-20270101-231200.bundle",
+    "bytes": 28817051,
+    "sha256": "b2e532915c8cc133005daaa206b38a04684317b4ccc1e2ea0d32c6817edc969f",
+    "verify_exit_code": 0,
+    "verify_output": "/home/user/wpa-dictionary-mirror-20270101-224500/archive/r4/wpa-dictionary-all-refs-mirror-deleted-pr-patches-r4-20270101-231200.bundle is okay\nThe bundle contains these 9 refs:\nc8495c6ae1f379007ae1e32ed440b067e747d434 refs/archive/pr/17/head\nbcc30ef333108fe31d8fb87c5c5710eb5eb488db refs/archive/pr/18/head\n115af357a48140153bfdd8903c80a2eec3844276 refs/archive/pr/4/head\n14699597f7fd1f91cde54dc705402a88dd4d6262 refs/archive/pr/6/head\nb933de87e3ffe9d134f2dfe48138d423374530f4 refs/heads/master\n80ef5feec0785f65cbe236330094199f83022338 refs/tags/mirror-archive-20270101-224500\n58d258b11ab84530a777b88f981943bc7a586994 refs/tags/mirror-deleted-pr-patches-r4-20270101-231200\n222138f499d791c79301e9fe41757e8beccc3e31 refs/tags/mirror-docs-r3-20270101-230227\n642f78360c627ee26fe2eb0ccc909d48b1023da7 refs/tags/mirror-recovery-r2-20270101-225747\nThe bundle records a complete history."
+  },
+  "checked_refs": [
+    {
+      "ref": "refs/heads/master",
+      "expected_sha": "b933de87e3ffe9d134f2dfe48138d423374530f4",
+      "remote_sha": "b933de87e3ffe9d134f2dfe48138d423374530f4",
+      "local_sha": "b933de87e3ffe9d134f2dfe48138d423374530f4",
+      "bundle_sha": "b933de87e3ffe9d134f2dfe48138d423374530f4"
+    },
+    {
+      "ref": "refs/archive/pr/4/head",
+      "expected_sha": "115af357a48140153bfdd8903c80a2eec3844276",
+      "remote_sha": "115af357a48140153bfdd8903c80a2eec3844276",
+      "local_sha": "115af357a48140153bfdd8903c80a2eec3844276",
+      "bundle_sha": "115af357a48140153bfdd8903c80a2eec3844276"
+    },
+    {
+      "ref": "refs/archive/pr/6/head",
+      "expected_sha": "14699597f7fd1f91cde54dc705402a88dd4d6262",
+      "remote_sha": "14699597f7fd1f91cde54dc705402a88dd4d6262",
+      "local_sha": "14699597f7fd1f91cde54dc705402a88dd4d6262",
+      "bundle_sha": "14699597f7fd1f91cde54dc705402a88dd4d6262"
+    },
+    {
+      "ref": "refs/archive/pr/17/head",
+      "expected_sha": "c8495c6ae1f379007ae1e32ed440b067e747d434",
+      "remote_sha": "c8495c6ae1f379007ae1e32ed440b067e747d434",
+      "local_sha": "c8495c6ae1f379007ae1e32ed440b067e747d434",
+      "bundle_sha": "c8495c6ae1f379007ae1e32ed440b067e747d434"
+    },
+    {
+      "ref": "refs/archive/pr/18/head",
+      "expected_sha": "bcc30ef333108fe31d8fb87c5c5710eb5eb488db",
+      "remote_sha": "bcc30ef333108fe31d8fb87c5c5710eb5eb488db",
+      "local_sha": "bcc30ef333108fe31d8fb87c5c5710eb5eb488db",
+      "bundle_sha": "bcc30ef333108fe31d8fb87c5c5710eb5eb488db"
+    },
+    {
+      "ref": "refs/tags/mirror-deleted-pr-patches-r4-20270101-231200",
+      "expected_sha": "58d258b11ab84530a777b88f981943bc7a586994",
+      "remote_sha": "58d258b11ab84530a777b88f981943bc7a586994",
+      "local_sha": "58d258b11ab84530a777b88f981943bc7a586994",
+      "bundle_sha": "58d258b11ab84530a777b88f981943bc7a586994"
+    }
+  ],
+  "all_local_refs": {
+    "refs/archive/pr/17/head": "c8495c6ae1f379007ae1e32ed440b067e747d434",
+    "refs/archive/pr/18/head": "bcc30ef333108fe31d8fb87c5c5710eb5eb488db",
+    "refs/archive/pr/4/head": "115af357a48140153bfdd8903c80a2eec3844276",
+    "refs/archive/pr/6/head": "14699597f7fd1f91cde54dc705402a88dd4d6262",
+    "refs/heads/master": "b933de87e3ffe9d134f2dfe48138d423374530f4",
+    "refs/tags/mirror-archive-20270101-224500": "80ef5feec0785f65cbe236330094199f83022338",
+    "refs/tags/mirror-deleted-pr-patches-r4-20270101-231200": "58d258b11ab84530a777b88f981943bc7a586994",
+    "refs/tags/mirror-docs-r3-20270101-230227": "222138f499d791c79301e9fe41757e8beccc3e31",
+    "refs/tags/mirror-recovery-r2-20270101-225747": "642f78360c627ee26fe2eb0ccc909d48b1023da7"
+  },
+  "remote_refs": {
+    "refs/archive/pr/17/head": "c8495c6ae1f379007ae1e32ed440b067e747d434",
+    "refs/archive/pr/18/head": "bcc30ef333108fe31d8fb87c5c5710eb5eb488db",
+    "refs/archive/pr/4/head": "115af357a48140153bfdd8903c80a2eec3844276",
+    "refs/archive/pr/6/head": "14699597f7fd1f91cde54dc705402a88dd4d6262",
+    "refs/heads/master": "b933de87e3ffe9d134f2dfe48138d423374530f4",
+    "refs/tags/mirror-archive-20270101-224500": "80ef5feec0785f65cbe236330094199f83022338",
+    "refs/tags/mirror-deleted-pr-patches-r4-20270101-231200": "58d258b11ab84530a777b88f981943bc7a586994",
+    "refs/tags/mirror-docs-r3-20270101-230227": "222138f499d791c79301e9fe41757e8beccc3e31",
+    "refs/tags/mirror-recovery-r2-20270101-225747": "642f78360c627ee26fe2eb0ccc909d48b1023da7"
+  }
+}
