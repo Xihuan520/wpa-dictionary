@@ -22,7 +22,7 @@
   "recovery_round_2": {
     "generated_at": "2027-01-01T14:57:47.474866+00:00",
     "target_sha_before": "80ef5feec0785f65cbe236330094199f83022338",
-    "target_sha_after": "PENDING_COMMIT",
+    "target_sha_after": "4f3c59d3d71177bc3f5638b8d98fbfcad5370f54",
     "release_tag": "mirror-recovery-r2-20270101-225747",
     "release_url": "https://github.com/Xihuan520/wpa-dictionary/releases/tag/mirror-recovery-r2-20270101-225747",
     "urls_scanned": 39066,

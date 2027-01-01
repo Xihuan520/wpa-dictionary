@@ -4,7 +4,7 @@
 - 上游：https://github.com/conwnet/wpa-dictionary
 - 镜像：https://github.com/Xihuan520/wpa-dictionary
 - 恢复前目标提交：`80ef5feec0785f65cbe236330094199f83022338`
-- 恢复后目标提交：`PENDING_COMMIT`
+- 恢复后目标提交：`4f3c59d3d71177bc3f5638b8d98fbfcad5370f54`
 - 归档 Release：https://github.com/Xihuan520/wpa-dictionary/releases/tag/mirror-recovery-r2-20270101-225747
 
 ## 本轮处理
