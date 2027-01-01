@@ -1,0 +1,17 @@
+From 14699597f7fd1f91cde54dc705402a88dd4d6262 Mon Sep 17 00:00:00 2001
+From: mzx344 <98388209+mzx344@users.noreply.github.com>
+Date: Tue, 25 Jan 2022 17:43:21 +0800
+Subject: [PATCH] Create mdo
+
+---
+ mdo | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 mdo
+
+diff --git a/mdo b/mdo
+new file mode 100644
+index 0000000..8b13789
+--- /dev/null
++++ b/mdo
+@@ -0,0 +1 @@
++

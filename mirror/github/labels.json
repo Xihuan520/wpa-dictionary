@@ -1,0 +1,79 @@
+[
+  {
+    "id": 672083788,
+    "node_id": "MDU6TGFiZWw2NzIwODM3ODg=",
+    "url": "https://api.github.com/repos/conwnet/wpa-dictionary/labels/bug",
+    "name": "bug",
+    "color": "ee0701",
+    "default": true,
+    "description": null,
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 672083789,
+    "node_id": "MDU6TGFiZWw2NzIwODM3ODk=",
+    "url": "https://api.github.com/repos/conwnet/wpa-dictionary/labels/duplicate",
+    "name": "duplicate",
+    "color": "cccccc",
+    "default": true,
+    "description": null,
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 672083790,
+    "node_id": "MDU6TGFiZWw2NzIwODM3OTA=",
+    "url": "https://api.github.com/repos/conwnet/wpa-dictionary/labels/enhancement",
+    "name": "enhancement",
+    "color": "84b6eb",
+    "default": true,
+    "description": null,
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 672083791,
+    "node_id": "MDU6TGFiZWw2NzIwODM3OTE=",
+    "url": "https://api.github.com/repos/conwnet/wpa-dictionary/labels/help%20wanted",
+    "name": "help wanted",
+    "color": "128A0C",
+    "default": true,
+    "description": null,
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 672083792,
+    "node_id": "MDU6TGFiZWw2NzIwODM3OTI=",
+    "url": "https://api.github.com/repos/conwnet/wpa-dictionary/labels/invalid",
+    "name": "invalid",
+    "color": "e6e6e6",
+    "default": true,
+    "description": null,
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 672083793,
+    "node_id": "MDU6TGFiZWw2NzIwODM3OTM=",
+    "url": "https://api.github.com/repos/conwnet/wpa-dictionary/labels/question",
+    "name": "question",
+    "color": "cc317c",
+    "default": true,
+    "description": null,
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 672083794,
+    "node_id": "MDU6TGFiZWw2NzIwODM3OTQ=",
+    "url": "https://api.github.com/repos/conwnet/wpa-dictionary/labels/wontfix",
+    "name": "wontfix",
+    "color": "ffffff",
+    "default": true,
+    "description": null,
+    "archived_at": null,
+    "archived_by": null
+  }
+]

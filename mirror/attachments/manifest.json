@@ -1,0 +1,99 @@
+[
+  {
+    "url": "https://api.github.com/repos/conwnet/wpa-dictionary/contents/birthday_Uddmmyyyy.txt?ref=115af357a48140153bfdd8903c80a2eec3844276",
+    "sources": [
+      "pr-thread-json:pulls/0004-pr.json"
+    ],
+    "local_path": "mirror/attachments/552064e473d968d5.txt",
+    "ok": true,
+    "status": 200,
+    "size": 1068,
+    "sha256": "7ed011c472c94b3b9bcb1067c6cbd945dddfc27df8ded2d1c0af0bbeb7d67c34"
+  },
+  {
+    "url": "https://api.github.com/repos/conwnet/wpa-dictionary/contents/birthday_ddmmyyyy.txt?ref=115af357a48140153bfdd8903c80a2eec3844276",
+    "sources": [
+      "pr-thread-json:pulls/0004-pr.json"
+    ],
+    "local_path": "mirror/attachments/f41c0bba14ed2836.txt",
+    "ok": true,
+    "status": 200,
+    "size": 332366,
+    "sha256": "f4894b35dae8a438c6f122e0945bc5adcd84b27d6b785123353c3b6fae0a08d8"
+  },
+  {
+    "url": "https://api.github.com/repos/conwnet/wpa-dictionary/contents/birthday_lddmmyyyy.txt?ref=115af357a48140153bfdd8903c80a2eec3844276",
+    "sources": [
+      "pr-thread-json:pulls/0004-pr.json"
+    ],
+    "local_path": "mirror/attachments/c486ba2e1e1747ad.txt",
+    "ok": false,
+    "error": "cannot access local variable 'failed' where it is not associated with a value"
+  },
+  {
+    "url": "https://github.com/conwnet/wpa-dictionary/blob/115af357a48140153bfdd8903c80a2eec3844276/birthday_Uddmmyyyy.txt",
+    "sources": [
+      "pr-thread-json:pulls/0004-pr.json"
+    ],
+    "local_path": "mirror/attachments/2e5415054ea711f1.txt",
+    "ok": true,
+    "status": 200,
+    "size": 166679,
+    "sha256": "f9d1e9bebec7210cdebdde756dcb0edc3fcc6180b26cfeb9c030af8cd3493401"
+  },
+  {
+    "url": "https://github.com/conwnet/wpa-dictionary/blob/115af357a48140153bfdd8903c80a2eec3844276/birthday_ddmmyyyy.txt",
+    "sources": [
+      "pr-thread-json:pulls/0004-pr.json"
+    ],
+    "local_path": "mirror/attachments/91f92520bae86b6c.txt",
+    "ok": true,
+    "status": 200,
+    "size": 880696,
+    "sha256": "1462817f0ce8e787f8a760657ab735698d51ec523e5a23bdaa79daae161b01c8"
+  },
+  {
+    "url": "https://github.com/conwnet/wpa-dictionary/blob/115af357a48140153bfdd8903c80a2eec3844276/birthday_lddmmyyyy.txt",
+    "sources": [
+      "pr-thread-json:pulls/0004-pr.json"
+    ],
+    "local_path": "mirror/attachments/f911e7da002979f8.txt",
+    "ok": true,
+    "status": 200,
+    "size": 166689,
+    "sha256": "77ed6c2b0fd522e716bf47768963c0b9d443e630853cd237805d32640232b83f"
+  },
+  {
+    "url": "https://github.com/conwnet/wpa-dictionary/raw/115af357a48140153bfdd8903c80a2eec3844276/birthday_Uddmmyyyy.txt",
+    "sources": [
+      "pr-thread-json:pulls/0004-pr.json"
+    ],
+    "local_path": "mirror/attachments/1855bc886160876e.txt",
+    "ok": true,
+    "status": 200,
+    "size": 6946680,
+    "sha256": "c802b6efb0d0baf9bc415fb226d44e180f0f15ce59975b2b4488056ce518d5dc"
+  },
+  {
+    "url": "https://github.com/conwnet/wpa-dictionary/raw/115af357a48140153bfdd8903c80a2eec3844276/birthday_ddmmyyyy.txt",
+    "sources": [
+      "pr-thread-json:pulls/0004-pr.json"
+    ],
+    "local_path": "mirror/attachments/669b8f049dc727e2.txt",
+    "ok": true,
+    "status": 200,
+    "size": 240462,
+    "sha256": "60f2d9afd22442d535dd89243dc7ef2c1f484b31a0db0b532d770fe14cb20025"
+  },
+  {
+    "url": "https://github.com/conwnet/wpa-dictionary/raw/115af357a48140153bfdd8903c80a2eec3844276/birthday_lddmmyyyy.txt",
+    "sources": [
+      "pr-thread-json:pulls/0004-pr.json"
+    ],
+    "local_path": "mirror/attachments/4050c652c191dddb.txt",
+    "ok": true,
+    "status": 200,
+    "size": 6946680,
+    "sha256": "c802b6efb0d0baf9bc415fb226d44e180f0f15ce59975b2b4488056ce518d5dc"
+  }
+]
