@@ -14,9 +14,9 @@
   "external_urls": 39071,
   "attachments_downloaded": 8,
   "attachment_failures": 1,
-  "generated_at": "2027-01-01T14:42:17.608384+00:00",
+  "generated_at": "2027-01-01T14:42:29.144940+00:00",
   "release_tag": "mirror-archive-20270101-224500",
   "release_url": "https://github.com/Xihuan520/wpa-dictionary/releases/tag/mirror-archive-20270101-224500",
   "failures": 5,
-  "final_target_sha": null
+  "final_target_sha": "d89896aee965c346d3575208a8efd14095f5dae3"
 }
