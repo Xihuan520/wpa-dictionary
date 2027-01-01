@@ -10,7 +10,7 @@
 ## 本轮处理
 
 1. 重新下载 2 个 PR 的 `.patch` 与 `.diff`，成功 4/4。
-2. 对已删除或当前 API 不可见的 PR #17、#18 保存 API 错误、HTTP 状态和 Git 引用证据；其提交对象仍在 bundle 中。
+2. 对已删除或当前 API 不可见的 PR #17、#18 保存 API 错误、HTTP 状态和 Git 引用证据；其提交对象仍在 bundle 中。第四轮进一步从 `merge-base`、提交链和树对象重建累积二进制 diff 与逐提交 `format-patch`。
 3. 扫描 Issue/PR 正文、评论、Review、时间线及 GitHub 元数据：识别源码文件链接 16 个，具体文件 具体文件 Git 对象校验成功 15 个，API 模板跳过 1 个。
 4. 识别并下载真正的 Issue/PR 附件：0 个，成功 0 个。
 5. 归档 Issue/PR 参与者头像：29 个，成功 29 个。
@@ -29,8 +29,8 @@
 
 | PR | Git ref | SHA | API | 补丁 |
 |---:|---|---|---|---|
-| #17 | `refs/pull/17/head` | `c8495c6ae1f379007ae1e32ed440b067e747d434` | 404 | 不可用/404 |
-| #18 | `refs/pull/18/head` | `bcc30ef333108fe31d8fb87c5c5710eb5eb488db` | 404 | 不可用/404 |
+| #17 | `refs/pull/17/head` | `c8495c6ae1f379007ae1e32ed440b067e747d434` | 404 | 原始端点 404；R4 已重建 2 个提交的累积 diff 与 format-patch |
+| #18 | `refs/pull/18/head` | `bcc30ef333108fe31d8fb87c5c5710eb5eb488db` | 404 | 原始端点 404；R4 已重建 12 个提交的累积 diff 与 format-patch |
 
 ## 附件结论
 
@@ -40,6 +40,6 @@
 
 ## 保留的限制
 
-- PR #17、#18 的 GitHub API 与网页补丁返回 404，通常表示 PR 或其源仓库已删除；其 `refs/pull/*/head` 引用、提交对象和 API 错误均已保留。
+- PR #17、#18 的 GitHub API 与网页补丁返回 404，通常表示 PR 或其源仓库已删除；其 `refs/pull/*/head` 引用、提交对象和 API 错误均已保留。第四轮生成的补丁是从本地 Git 对象重建，不是删除前的 GitHub 原始下载文件；若曾发生强制推送、压缩提交或基准分支变更，可能与原始 PR 补丁存在差异。详见 `mirror/recovery/deleted-pr-reconstruction-r4.md`。
 - 上游没有 License 文件，镜像未自行添加许可证；版权仍归原作者。
 - 首轮的失败 JSONL、原始 Issue/PR JSON、失败下载响应和校验文件均未删除。

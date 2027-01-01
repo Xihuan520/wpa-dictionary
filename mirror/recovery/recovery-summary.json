@@ -50,5 +50,14 @@
       "final_target_sha": "d89896aee965c346d3575208a8efd14095f5dae3"
     }
   },
-  "source_links_processed": 16
+  "source_links_processed": 16,
+  "r4_deleted_pr_reconstruction": {
+    "generated_at": "2027-01-01T15:11:00.871708+00:00",
+    "mirror_head_before_commit": "021bfcdc3a78dc43238c56fbe7c6c3c047bb46cf",
+    "reconstructed_prs": 2,
+    "total_commits": 14,
+    "manifest": "mirror/pulls/reconstructed/reconstruction-manifest.json",
+    "report": "mirror/recovery/deleted-pr-reconstruction-r4.md",
+    "note": "PR #17 and #18 original GitHub patch endpoints remain 404, but their preserved head refs and commit objects allow cumulative binary diffs and per-commit format-patch files to be reconstructed."
+  }
 }

@@ -1,0 +1,12 @@
+ README.md              |    259 -
+ birthday.txt           | 539314 -----------------------------------
+ birthday_Uddmmyyyy.txt | 694668 ----------------------------------------------
+ birthday_ddmmyyyy.txt  |  26718 --
+ birthday_lddmmyyyy.txt | 694668 ----------------------------------------------
+ common.txt             |   2493 -
+ english.txt            | 672046 --------------------------------------------
+ normalize.py           |     11 -
+ other-0.txt            |   2188 -
+ other-1.txt            | 168068 -----------
+ other-2.txt            |  14387 -
+ 11 files changed, 2814820 deletions(-)

@@ -1,0 +1,244 @@
+{
+  "generated_at": "2027-01-01T15:11:00.871708+00:00",
+  "source_repo": "https://github.com/conwnet/wpa-dictionary",
+  "mirror_repo": "https://github.com/Xihuan520/wpa-dictionary",
+  "mirror_head_before_commit": "021bfcdc3a78dc43238c56fbe7c6c3c047bb46cf",
+  "upstream_default_branch": "master",
+  "upstream_final_commit": "a7c1344b6726b484fc5f851d9847f3395f4ad075",
+  "prs": [
+    {
+      "pr": 17,
+      "pull_ref": "refs/archive/pr/17/head",
+      "head_sha": "c8495c6ae1f379007ae1e32ed440b067e747d434",
+      "merge_base_sha": "a7c1344b6726b484fc5f851d9847f3395f4ad075",
+      "commit_count": 2,
+      "commits": [
+        {
+          "sha": "c8495c6ae1f379007ae1e32ed440b067e747d434",
+          "date": "2025-08-08T06:47:09+08:00",
+          "author": "12private12 <120792mon@gmail.com>",
+          "subject": "Delete README.md"
+        },
+        {
+          "sha": "c9d0dc6258cd9903c4b3d21bb06b0d634ed3359b",
+          "date": "2025-08-08T06:46:40+08:00",
+          "author": "12private12 <120792mon@gmail.com>",
+          "subject": "Update README.md"
+        }
+      ],
+      "files": {
+        "cumulative_diff": {
+          "path": "mirror/pulls/reconstructed/0017-reconstructed-cumulative.diff",
+          "bytes": 8998,
+          "sha256": "dea72b027a025dd11997cef4475a4c8595fd2fcfde59f97dc178b7747ea825ab"
+        },
+        "format_patch": {
+          "path": "mirror/pulls/reconstructed/0017-reconstructed-commits.patch",
+          "bytes": 9702,
+          "sha256": "4219793c415f4ecc2c3301136a1e3caaa926f4a1134e2c07efda2ec4043fa62f"
+        },
+        "diffstat": {
+          "path": "mirror/pulls/reconstructed/0017-reconstructed-stat.txt",
+          "bytes": 114,
+          "sha256": "98fb56b51c288880cab5d8719ef8039dc0b4ba870f4e5c18c8983ce9726800dc"
+        },
+        "commits": {
+          "path": "mirror/pulls/reconstructed/0017-commits.tsv",
+          "bytes": 236,
+          "sha256": "0025f32f82436227802f96b6323b885948ed14e15dbcdfd878061665c23703d8"
+        }
+      },
+      "original_404_evidence": [
+        {
+          "path": "mirror/github/deleted-pull-refs/0017-comments.json",
+          "bytes": 2,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "path": "mirror/github/deleted-pull-refs/0017-pr.diff.http-404",
+          "bytes": 9,
+          "sha256": "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
+        },
+        {
+          "path": "mirror/github/deleted-pull-refs/0017-pr.diff.http-404-1798815425176",
+          "bytes": 9,
+          "sha256": "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
+        },
+        {
+          "path": "mirror/github/deleted-pull-refs/0017-pr.diff.http-404-1798815474005",
+          "bytes": 9,
+          "sha256": "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
+        },
+        {
+          "path": "mirror/github/deleted-pull-refs/0017-pr.patch.http-404",
+          "bytes": 9,
+          "sha256": "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
+        },
+        {
+          "path": "mirror/github/deleted-pull-refs/0017-pr.patch.http-404-1798815424489",
+          "bytes": 9,
+          "sha256": "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
+        },
+        {
+          "path": "mirror/github/deleted-pull-refs/0017-pr.patch.http-404-1798815473141",
+          "bytes": 9,
+          "sha256": "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
+        },
+        {
+          "path": "mirror/github/deleted-pull-refs/0017-recovery.json",
+          "bytes": 1649,
+          "sha256": "9ff2dacfe79c746186164bf13004fe266693f79543c47bc4117731c466a44156"
+        }
+      ],
+      "method": "git merge-base + git diff --binary and git format-patch --binary",
+      "caveat": "This is reconstructed from preserved Git objects. It equals the PR's cumulative code change only when the retained head is the original PR tip and the merge base is the original target-base commit. GitHub's deleted PR page, comments, and original patch endpoint remain unavailable."
+    },
+    {
+      "pr": 18,
+      "pull_ref": "refs/archive/pr/18/head",
+      "head_sha": "bcc30ef333108fe31d8fb87c5c5710eb5eb488db",
+      "merge_base_sha": "a7c1344b6726b484fc5f851d9847f3395f4ad075",
+      "commit_count": 12,
+      "commits": [
+        {
+          "sha": "bcc30ef333108fe31d8fb87c5c5710eb5eb488db",
+          "date": "2025-08-08T06:50:44+08:00",
+          "author": "12private12 <120792mon@gmail.com>",
+          "subject": "Delete other-0.txt"
+        },
+        {
+          "sha": "1576b56806afbaccb31a221d09ba1cb5632c80ff",
+          "date": "2025-08-08T06:50:29+08:00",
+          "author": "12private12 <120792mon@gmail.com>",
+          "subject": "Delete other-1.txt"
+        },
+        {
+          "sha": "e4092f1da8bf1405de34f62d8e0ae26e29b66a73",
+          "date": "2025-08-08T06:50:16+08:00",
+          "author": "12private12 <120792mon@gmail.com>",
+          "subject": "Delete common.txt"
+        },
+        {
+          "sha": "fc2cdca80ead765cc62d1aee212047b63549235e",
+          "date": "2025-08-08T06:49:55+08:00",
+          "author": "12private12 <120792mon@gmail.com>",
+          "subject": "Delete birthday_lddmmyyyy.txt"
+        },
+        {
+          "sha": "064f7092d695f73a017bd638d49d3f7337af7c4e",
+          "date": "2025-08-08T06:49:45+08:00",
+          "author": "12private12 <120792mon@gmail.com>",
+          "subject": "Delete birthday_ddmmyyyy.txt"
+        },
+        {
+          "sha": "0c3eb0bfc58d42b236cbbdd61aac137847ac41a4",
+          "date": "2025-08-08T06:49:16+08:00",
+          "author": "12private12 <120792mon@gmail.com>",
+          "subject": "Delete birthday_Uddmmyyyy.txt"
+        },
+        {
+          "sha": "320d2ecf9b511632c50c193a7dadf08b5ed53590",
+          "date": "2025-08-08T06:49:07+08:00",
+          "author": "12private12 <120792mon@gmail.com>",
+          "subject": "Delete birthday.txt"
+        },
+        {
+          "sha": "0e8af46f51397c841a3f8007513d4217ccd2d554",
+          "date": "2025-08-08T06:48:55+08:00",
+          "author": "12private12 <120792mon@gmail.com>",
+          "subject": "Delete other-2.txt"
+        },
+        {
+          "sha": "c47bb040b074f3aa18b1584c6cd88cebe0ebfd37",
+          "date": "2025-08-08T06:48:01+08:00",
+          "author": "12private12 <120792mon@gmail.com>",
+          "subject": "Delete english.txt"
+        },
+        {
+          "sha": "7e1b494018e8664b4e5b3419aeb212eef2dc5c3b",
+          "date": "2025-08-08T06:47:48+08:00",
+          "author": "12private12 <120792mon@gmail.com>",
+          "subject": "Delete normalize.py"
+        },
+        {
+          "sha": "c8495c6ae1f379007ae1e32ed440b067e747d434",
+          "date": "2025-08-08T06:47:09+08:00",
+          "author": "12private12 <120792mon@gmail.com>",
+          "subject": "Delete README.md"
+        },
+        {
+          "sha": "c9d0dc6258cd9903c4b3d21bb06b0d634ed3359b",
+          "date": "2025-08-08T06:46:40+08:00",
+          "author": "12private12 <120792mon@gmail.com>",
+          "subject": "Update README.md"
+        }
+      ],
+      "files": {
+        "cumulative_diff": {
+          "path": "mirror/pulls/reconstructed/0018-reconstructed-cumulative.diff",
+          "bytes": 31584720,
+          "sha256": "b69b596305e5f89b0b0d6d6f3e02fca6aa663d32c6ea0eb149e3621acb3ef7dd"
+        },
+        "format_patch": {
+          "path": "mirror/pulls/reconstructed/0018-reconstructed-commits.patch",
+          "bytes": 31588943,
+          "sha256": "902724e0957334c69743301c3794e301a226dc58d59f96a26f176cb00a14de28"
+        },
+        "diffstat": {
+          "path": "mirror/pulls/reconstructed/0018-reconstructed-stat.txt",
+          "bytes": 603,
+          "sha256": "0b6a3b43d702d64131a9d11a447def0646eea09bc958419f45cb42bbd733b1c8"
+        },
+        "commits": {
+          "path": "mirror/pulls/reconstructed/0018-commits.tsv",
+          "bytes": 1469,
+          "sha256": "67b5d7d18b331e5d7dff171817d227de1a046f2313cff44710ee942fae4600df"
+        }
+      },
+      "original_404_evidence": [
+        {
+          "path": "mirror/github/deleted-pull-refs/0018-comments.json",
+          "bytes": 2,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "path": "mirror/github/deleted-pull-refs/0018-pr.diff.http-404",
+          "bytes": 9,
+          "sha256": "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
+        },
+        {
+          "path": "mirror/github/deleted-pull-refs/0018-pr.diff.http-404-1798815430759",
+          "bytes": 9,
+          "sha256": "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
+        },
+        {
+          "path": "mirror/github/deleted-pull-refs/0018-pr.diff.http-404-1798815479502",
+          "bytes": 9,
+          "sha256": "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
+        },
+        {
+          "path": "mirror/github/deleted-pull-refs/0018-pr.patch.http-404",
+          "bytes": 9,
+          "sha256": "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
+        },
+        {
+          "path": "mirror/github/deleted-pull-refs/0018-pr.patch.http-404-1798815430065",
+          "bytes": 9,
+          "sha256": "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
+        },
+        {
+          "path": "mirror/github/deleted-pull-refs/0018-pr.patch.http-404-1798815478852",
+          "bytes": 9,
+          "sha256": "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
+        },
+        {
+          "path": "mirror/github/deleted-pull-refs/0018-recovery.json",
+          "bytes": 1649,
+          "sha256": "bc5507d713e939555d5eb0c0faf9910cb21b1d6d5c13703c2dd9f31671890e4a"
+        }
+      ],
+      "method": "git merge-base + git diff --binary and git format-patch --binary",
+      "caveat": "This is reconstructed from preserved Git objects. It equals the PR's cumulative code change only when the retained head is the original PR tip and the merge base is the original target-base commit. GitHub's deleted PR page, comments, and original patch endpoint remain unavailable."
+    }
+  ]
+}
