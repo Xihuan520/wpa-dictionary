@@ -1140,13 +1140,51 @@
     }
   ],
   "raw_patch": {
-    "status": 200,
+    "ok": true,
+    "http_status": 200,
+    "content_type": "text/plain; charset=utf-8",
     "size": 15554551,
-    "sha256": "747355884a0e7ed98d6635f9aeba5b1b7e9fa6485a86b06866fe8b40e0c96fa4"
+    "sha256": "747355884a0e7ed98d6635f9aeba5b1b7e9fa6485a86b06866fe8b40e0c96fa4",
+    "local_path": "pulls/0004-pr.patch.retry-1798814960",
+    "recovered_at": "2027-01-01T14:49:16.257205+00:00",
+    "recovery_round": 2,
+    "cached": true
   },
   "raw_diff": {
-    "status": 200,
+    "ok": true,
+    "http_status": 200,
+    "content_type": "text/plain; charset=utf-8",
     "size": 15552992,
-    "sha256": "351f0511d345b52f40d5eea90bab47102a3ce8cfc5f6e184f3dc867cb6235eb5"
-  }
+    "sha256": "351f0511d345b52f40d5eea90bab47102a3ce8cfc5f6e184f3dc867cb6235eb5",
+    "local_path": "pulls/0004-pr.diff.retry-1798814964",
+    "recovered_at": "2027-01-01T14:49:16.257205+00:00",
+    "recovery_round": 2,
+    "cached": true
+  },
+  "raw_patch_history": [
+    {
+      "round": 1,
+      "at": "2027-01-01T14:41:00Z",
+      "record": {
+        "status": 200,
+        "size": 15554551,
+        "sha256": "747355884a0e7ed98d6635f9aeba5b1b7e9fa6485a86b06866fe8b40e0c96fa4"
+      }
+    }
+  ],
+  "recovery": {
+    "round2_at": "2027-01-01T14:57:47.474866+00:00",
+    "patch_or_diff": ".diff"
+  },
+  "raw_diff_history": [
+    {
+      "round": 1,
+      "at": "2027-01-01T14:41:00Z",
+      "record": {
+        "status": 200,
+        "size": 15552992,
+        "sha256": "351f0511d345b52f40d5eea90bab47102a3ce8cfc5f6e184f3dc867cb6235eb5"
+      }
+    }
+  ]
 }

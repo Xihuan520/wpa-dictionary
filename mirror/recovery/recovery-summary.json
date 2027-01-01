@@ -1,0 +1,53 @@
+{
+  "generated_at": "2027-01-01T14:57:47.474866+00:00",
+  "target_sha_before": "80ef5feec0785f65cbe236330094199f83022338",
+  "target_sha_after": "PENDING_COMMIT",
+  "release_tag": "mirror-recovery-r2-20270101-225747",
+  "release_url": "https://github.com/Xihuan520/wpa-dictionary/releases/tag/mirror-recovery-r2-20270101-225747",
+  "urls_scanned": 39066,
+  "source_links": 16,
+  "source_links_verified": 16,
+  "source_links_skipped_templates": 1,
+  "pr_patches_total": 4,
+  "pr_patches_ok": 4,
+  "deleted_or_inaccessible_pr_refs": 2,
+  "user_attachments_total": 0,
+  "user_attachments_ok": 0,
+  "avatars_total": 29,
+  "avatars_ok": 29,
+  "release_assets_upstream": 0,
+  "wiki_available": false,
+  "actions_runs": 0,
+  "expected_unavailable": [
+    "PR #17/#18 API 与原始补丁为 404；其 Git pull refs/objects 已保留。"
+  ],
+  "initial_false_positives_resolved": [
+    "PR 正文中的 GitHub contents/blob/raw 源码链接不是附件；已按 Git 对象核验。"
+  ],
+  "first_run": {
+    "release_tag": "mirror-archive-20270101-224500",
+    "release_url": "https://github.com/Xihuan520/wpa-dictionary/releases/tag/mirror-archive-20270101-224500",
+    "stats": {
+      "upstream_default_branch": "master",
+      "upstream_description": "WPA/WPA2 密码字典，用于 wifi 密码暴力破解",
+      "upstream_license": null,
+      "threads": 16,
+      "issues": 14,
+      "pull_requests": 2,
+      "forks": 751,
+      "upstream_commit": "a7c1344b6726b484fc5f851d9847f3395f4ad075",
+      "commits": 24,
+      "branches": 1,
+      "tags": 0,
+      "pr_git_refs": 4,
+      "external_urls": 39071,
+      "attachments_downloaded": 8,
+      "attachment_failures": 1,
+      "generated_at": "2027-01-01T14:42:29.144940+00:00",
+      "release_tag": "mirror-archive-20270101-224500",
+      "release_url": "https://github.com/Xihuan520/wpa-dictionary/releases/tag/mirror-archive-20270101-224500",
+      "failures": 5,
+      "final_target_sha": "d89896aee965c346d3575208a8efd14095f5dae3"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "number": 18,
+  "git_ref": "refs/pull/18/head",
+  "git_sha": "bcc30ef333108fe31d8fb87c5c5710eb5eb488db",
+  "upstream_pr_api": "deleted_or_unavailable",
+  "endpoints": {
+    "pull": {
+      "http_status": 404,
+      "error": "gh: Not Found (HTTP 404)",
+      "available": false
+    },
+    "issue": {
+      "http_status": 404,
+      "error": "gh: Not Found (HTTP 404)",
+      "available": false
+    },
+    "comments": {
+      "http_status": 200,
+      "error": "",
+      "available": true
+    },
+    "reviews": {
+      "http_status": 404,
+      "error": "gh: Not Found (HTTP 404)",
+      "available": false
+    },
+    "review_comments": {
+      "http_status": 404,
+      "error": "gh: Not Found (HTTP 404)",
+      "available": false
+    },
+    "files": {
+      "http_status": 404,
+      "error": "gh: Not Found (HTTP 404)",
+      "available": false
+    }
+  },
+  "patch": {
+    "ok": false,
+    "http_status": 404,
+    "content_type": "text/plain; charset=utf-8",
+    "size": 9,
+    "error": "curl failed rc=0",
+    "error_body": "/home/user/wpa-dictionary-mirror-20270101-224500/work/mirror/github/deleted-pull-refs/0018-pr.patch.http-404-1798815478852"
+  },
+  "diff": {
+    "ok": false,
+    "http_status": 404,
+    "content_type": "text/plain; charset=utf-8",
+    "size": 9,
+    "error": "curl failed rc=0",
+    "error_body": "/home/user/wpa-dictionary-mirror-20270101-224500/work/mirror/github/deleted-pull-refs/0018-pr.diff.http-404-1798815479502"
+  },
+  "note": "GitHub API/raw patch returns 404 for a deleted or inaccessible PR; the Git pull ref and object are preserved in the bundle.",
+  "recovered_at": "2027-01-01T14:57:47.474866+00:00"
+}
